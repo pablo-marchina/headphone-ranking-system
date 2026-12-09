@@ -1,3 +1,15 @@
+# Headphone Ranking System — Applied Acoustic Modeling
+
+Personal data analysis project combining acoustic measurements, distortion information and market prices to evaluate perceptual cost-effectiveness of headphones.
+
+**Technical focus:** Python data pipelines, entity matching, psychoacoustic modeling, ranking and price resolution. Consult the original methodology, source documentation and limitations before interpreting rankings.
+
+**Security:** configure credentials only in the local environment. The tracked environment file has been removed from the current branch; historical credentials must be revoked or rotated by their owner. Do not commit real keys or tokens.
+
+Source availability, reuse rights and model sensitivity remain separate validation concerns.
+
+---
+
 # 🎧 Sistema de Ranking de Fones — Custo-Benefício Perceptual
 
 Avalia fones de ouvido cruzando dados acústicos (AutoEQ), distorção (RTINGS) e preço (Mercado Livre), produzindo um ranking de custo-benefício baseado em psicoacústica.
