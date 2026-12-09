@@ -4,7 +4,7 @@ Personal data analysis project combining acoustic measurements, distortion infor
 
 **Technical focus:** Python data pipelines, entity matching, psychoacoustic modeling, ranking and price resolution. Consult the original methodology, source documentation and limitations before interpreting rankings.
 
-**Security:** configure credentials only in the local environment. The tracked environment file has been removed from the current branch; historical credentials must be revoked or rotated by their owner. Do not commit real keys or tokens.
+**Security:** configure credentials only in the local environment. Use the checked-in `.env.example` as a template. Do not commit real keys or tokens.
 
 Source availability, reuse rights and model sensitivity remain separate validation concerns.
 
