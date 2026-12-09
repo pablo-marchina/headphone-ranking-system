@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+.DS_Store
+output/*.csv
+data/*.json
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
