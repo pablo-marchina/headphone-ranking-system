@@ -1,0 +1,3 @@
+[submodule "autoeq_repo"]
+	path = autoeq_repo
+	url = https://github.com/jaakkopasanen/AutoEq.git
