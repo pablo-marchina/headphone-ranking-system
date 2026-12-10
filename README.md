@@ -8,6 +8,21 @@ Personal data analysis project combining acoustic measurements, distortion infor
 
 Source availability, reuse rights and model sensitivity remain separate validation concerns.
 
+## Ranking methodology
+
+```mermaid
+flowchart LR
+ A[Acoustic and distortion measurements] --> B[Entity matching]
+ B --> C[Perceptual error and confidence]
+ D[Resolved prices] --> E[Final score]
+ C --> E
+```
+
+The documented score combines measurement confidence, modeled acoustic error and price. Inspect [the scoring implementation](src/scoring/final_score.py), [the Olive-score component](src/scoring/olive_score.py), [price-resolution tests](tests/test_price_resolution.py) and [collector tests](tests/test_mercadolivre_collector.py).
+
+A ranking is conditional on the chosen perceptual model, sample coverage, data reuse rights and price observations. No universal listening-quality or independently calibrated cost-effectiveness claim is made. Configure credentials locally using `.env.example`; never commit real credentials.
+
+
 ---
 
 # 🎧 Sistema de Ranking de Fones — Custo-Benefício Perceptual
